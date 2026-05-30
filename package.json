@@ -1,0 +1,19 @@
+{
+  "name": "eslint-plugin-for-pet-projects",
+  "version": "1.0.8",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Nikita Romanov",
+  "license": "ISC",
+  "description": "A comprehensive set of custom ESLint rules designed to enforce best practices and conventions within personal projects.",
+  "peerDependencies": {
+    "eslint": ">=9.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4"
+  }
+}
